@@ -1,0 +1,16 @@
+{
+  "name": "PulseForum — Community & Real-Time Chat",
+  "short_name": "PulseForum",
+  "description": "Hybrid community discussion forum with real-time channels, DMs, search, and moderation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
